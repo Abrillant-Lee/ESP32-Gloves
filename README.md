@@ -2,8 +2,8 @@
 <p align="center">
   <b>心中有火，眼中有光，系万物于 鸿蒙，联数据辅众生——Maker-IoT，改变世界的开发者<br>
 </b><br>
-  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://shields.io/github/license/1Panel-dev/1Panel?color=%231890FF" alt="License: GPL v3"></a>
-  <a href="https://github.com/Abrillant-Lee/ESP32-Gloves"><img src="https://img.shields.io/github/stars/1Panel-dev/1Panel?color=%231890FF&style=flat-square" alt="Stars"></a>
+  <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://shields.io/github/license/Abrillant-Lee/ESP32-Gloves?color=%231890FF" alt="License: GPL v3"></a>
+  <a href="https://github.com/Abrillant-Lee/ESP32-Gloves"><img src="https://img.shields.io/github/stars/Abrillant-Lee/ESP32-Gloves?color=%231890FF&style=flat-square" alt="Stars"></a>
   <a href="https://space.bilibili.com/519646621"><img src="https://img.shields.io/badge/-Bilibili-FF69B4?style=plastic&logo=bilibili&logoColor=white" alt="Bilibili"></a>
   <a href="https://www.douyin.com/user/MS4wLjABAAAAQibyq20SOLrk5Lk67ktTQZb3-kztJ3k_cC8_eVi1FOA"><img src="https://img.shields.io/badge/-Douyin-000000?style=plastic&logo=tiktok&logoColor=white" alt="Douyin"></a>
   <a href="https://mp.weixin.qq.com/s/_FfzsiK6Bpmyho9xrrCHAw"><img src="https://img.shields.io/badge/-WeChat-7BB32E?style=plastic&logo=wechat&logoColor=white" alt="WeChat"></a><br>
